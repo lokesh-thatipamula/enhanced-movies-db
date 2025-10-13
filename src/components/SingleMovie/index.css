@@ -1,0 +1,36 @@
+.movie-details-container {
+  padding: 2%;
+  background-color: #000;
+  color: #fff;
+  font-size: 20px;
+}
+
+.cast-details-container {
+  margin: 0;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  align-items: center;
+  list-style-type: none;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.cast-tile {
+  width: 25%;
+  min-height: 300px;
+  padding: 1%;
+  margin: 1%;
+  background-color: red;
+  color: #fff;
+  border-radius: 12px;
+}
+
+.d-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
