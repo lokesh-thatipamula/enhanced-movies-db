@@ -97,7 +97,7 @@ const Searched = () => {
                     className="page-control-button"
                     type="button"
                   >
-                    -
+                    Prev
                   </button>
                   <p>{currentPage}</p>
                   <button
@@ -105,7 +105,7 @@ const Searched = () => {
                     className="page-control-button"
                     type="button"
                   >
-                    +
+                    Next
                   </button>
                 </div>
               </>

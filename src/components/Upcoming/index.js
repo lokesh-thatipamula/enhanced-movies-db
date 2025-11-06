@@ -80,7 +80,7 @@ const Upcoming = () => {
               className="page-control-button"
               type="button"
             >
-              -
+              Prev
             </button>
             <p>{currentPage}</p>
             <button
@@ -88,7 +88,7 @@ const Upcoming = () => {
               className="page-control-button"
               type="button"
             >
-              +
+              Next
             </button>
           </div>
         </>

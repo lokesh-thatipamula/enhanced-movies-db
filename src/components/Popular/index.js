@@ -79,7 +79,7 @@ const Popular = () => {
               className="page-control-button"
               type="button"
             >
-              -
+              Prev
             </button>
             <p>{currentPage}</p>
             <button
@@ -87,7 +87,7 @@ const Popular = () => {
               className="page-control-button"
               type="button"
             >
-              +
+              Next
             </button>
           </div>
         </>

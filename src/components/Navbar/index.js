@@ -16,25 +16,25 @@ const Navbar = () => (
       return (
         <nav>
           <h1>movieDB</h1>
-          <Link to='/'>
-            <button className='nav-buttons' type='button'>
+          <Link to="/">
+            <button className="nav-buttons" type="button">
               Popular
             </button>
           </Link>
-          <Link to='/top-rated'>
-            <button className='nav-buttons' type='button'>
+          <Link to="/top-rated">
+            <button className="nav-buttons" type="button">
               Top Rated
             </button>
           </Link>
-          <Link to='upcoming'>
-            <button className='nav-buttons' type='button'>
+          <Link to="upcoming">
+            <button className="nav-buttons" type="button">
               Upcoming
             </button>
           </Link>
           <div>
-            <input value={search} onChange={onSearch} type='textbox' />
-            <Link to='/searched'>
-              <button type='button'>search</button>
+            <input value={search} onChange={onSearch} type="textbox" />
+            <Link to="/searched">
+              <button type="button">search</button>
             </Link>
           </div>
         </nav>
